@@ -3,10 +3,10 @@
 Follow instructions in the [plugin's manual](https://kupofty.github.io/NmeaGenerator_pi/nmeagenerator_plugin/index.html).
 
 
-## Generic Install Process
+## INSTALL: Building Plugins generic README.
 
 Install build dependencies as described in the
-[opencpn's manual](https://opencpn-manuals.github.io/main/AlternativeWorkflow/Local-Build.html)
+[manual](https://opencpn-manuals.github.io/main/AlternativeWorkflow/Local-Build.html)
 
 After cloning, enter this directory, setup the library submodule and
 enter a fresh working directory:
@@ -64,7 +64,7 @@ neither required nor convenient and can be excluded. However, doing it
 represents a tested baseline.
 
 Actual builds can (i. e., should) be performed without administrative
-privileges by running 
+privileges by running
 
     > ..\ci\appveyor.bat
 
