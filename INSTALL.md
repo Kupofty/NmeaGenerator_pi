@@ -1,8 +1,3 @@
-## Custom Install Process
-
-Follow instructions in the [plugin's manual](https://kupofty.github.io/NmeaGenerator_pi/nmeagenerator_plugin/index.html).
-
-
 ## INSTALL: Building Plugins generic README.
 
 Install build dependencies as described in the

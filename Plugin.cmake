@@ -41,6 +41,7 @@ set(PKG_IS_OPEN_SOURCE "yes")
 set(PKG_HOMEPAGE https://github.com/Kupofty/NmeaGenerator_pi)
 set(PKG_INFO_URL https://kupofty.github.io/NmeaGenerator_pi/nmeagenerator_plugin/index.html) #Used in the website button
 
+
 # ------- Code sources --------
 set(SRC
     # OCPN plugin
@@ -90,15 +91,6 @@ set (SOURCE_FILES ${SRC})
 # Set API version
 set(PKG_API_LIB api-20)
 
-# Minimum version which should be loaded. Ignored if api < 22. 
-# Allows plugins using functions from 1.22+ API to be loaded by 
-# hosts only supporting 1.21; plugins then needs to check if host 
-# supports 1.22+ before using such functions. 
-# If undefined, plugin will only be loaded by host supporting the 
-# included api. 
-## set(MIN_API_VERSION 1.21) 
-
-  
 
 # Late initialization
 macro(late_init)

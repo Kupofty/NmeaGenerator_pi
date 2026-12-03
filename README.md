@@ -1,32 +1,28 @@
 # NmeaGenerator_pi
 
-NmeaGenerator is an [OpenCPN](https://opencpn.org) plugin for generating, transmitting, and simulating **NMEA 0183** data without physical navigation hardware.
+**NmeaGenerator_pi** is a plugin for [OpenCPN](https://opencpn.org) that lets you generate, transmit, and simulate **NMEA 0183** data without any physical navigation hardware.
 
+## Features
 
+- Send custom NMEA sentences
+- Build common NMEA sentences with guided input
+- Generate configurable NMEA data streams
+- Simulate own-ship navigation
+- Simulate AIS targets in real time
 
-### Features
-The plugin provides tools to:
-
-* Send custom NMEA sentences
-* Build common NMEA sentences
-* Generate configurable NMEA data streams
-* Simulate own-ship navigation
-* Simulate AIS targets in real time
-
-Useful for OpenCPN development, testing, AIS/GPS simulation, and NMEA debugging.
-
-
+Ideal for OpenCPN development, testing, GPS/AIS simulation, and NMEA debugging.
 
 ## Documentation
 
-Available in the online [User Manual](https://kupofty.github.io/NmeaGenerator_pi/nmeagenerator_plugin/index.html).
-
-
+Full documentation is available in the [User Manual](https://kupofty.github.io/NmeaGenerator_pi/nmeagenerator_plugin/index.html).
 
 ## Installation
 
-Install directly through plugin catalogue (**OpenCPN → Options → Plugins**), or download packages from [Cloudsmith](https://cloudsmith.io/~kupoftyopencpn/repos/).
+- **From the plugin catalogue (recommended)**  
+Open OpenCPN and go to **Options → Plugins**, then install *NmeaGenerator* from the list.
 
-To build from source, see [`INSTALL.md`](INSTALL.md).
+- **From packages**  
+Download prebuilt packages from [Cloudsmith](https://cloudsmith.io/~kupoftyopencpn/repos/).
 
-
+- **From source**  
+See [INSTALL.md](INSTALL.md) or the [User Manual](https://kupofty.github.io/NmeaGenerator_pi/nmeagenerator_plugin/index.html) for build instructions.

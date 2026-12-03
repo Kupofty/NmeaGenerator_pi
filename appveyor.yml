@@ -8,7 +8,7 @@ image:
 
 platform:
   - Win32
-  - x64
+  #- x64
 
 configuration: RelWithDebInfo
 test: false
